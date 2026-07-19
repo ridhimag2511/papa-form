@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Business Owner Registration Form</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+   <div class="heading">
+    <h1>Business Owner Registration Form</h1>
+</div>
+<h2>👤 Personal Details</h2>
+
+<div class="form-container"></div>
+<form method="POST">
+    <label for="fullname">Full Name</label><br>
+<input type="text" id="fullname" name="fullname" placeholder="Enter your full name"><br><br>
+<label for="fathername">Father's Name</label><br>
+<input type="text" id="fathername" name="fathername" placeholder="Enter father's name"><br><br>
+
+<label for="mothername">Mother's Name</label><br>
+<input type="text" id="mothername" name="mothername" placeholder="Enter mother's name"><br><br>
+
+<label for="gender">Gender</label><br>
+
+<input type="radio" id="male" name="gender" value="Male">
+<label for="male">Male</label>
+
+<input type="radio" id="female" name="gender" value="Female">
+<label for="female">Female</label>
+
+<input type="radio" id="other" name="gender" value="Other">
+<label for="other">Other</label>
+
+<br><br>
+
+<label for="dob">Date of Birth</label><br>
+<input type="date" id="dob" name="dob"><br><br>
+
+<label for="mobile">Mobile Number</label><br>
+<input type="tel" id="mobile" name="mobile" placeholder="Enter mobile number"><br><br>
+
+<label for="altmobile">Alternate Mobile Number</label><br>
+<input type="tel" id="altmobile" name="altmobile" placeholder="Enter alternate mobile number"><br><br>
+
+<label for="email">Email Address</label><br>
+<input type="email" id="email" name="email" placeholder="Enter email address"><br><br>
+
+<label for="aadhaar">Aadhaar Number (Optional)</label><br>
+<input type="text" id="aadhaar" name="aadhaar" placeholder="Enter Aadhaar number"><br><br>
+
+<hr>
+<h2>👨‍👩‍👧‍👦 Family Details</h2>
+<p>Family information will be added here.</p>
+<label for="marital">Marital Status</label><br>
+
+<input type="radio" id="single" name="marital" value="Single">
+<label for="single">Single</label>
+
+<input type="radio" id="married" name="marital" value="Married">
+<label for="married">Married</label>
+
+<br><br>
+<div id="spouseSection" style="display: none;">
+
+    <label for="spouse">Wife/Husband Name</label><br>
+    <input type="text" id="spouse" name="spouse" placeholder="Enter spouse name"><br><br>
+
+</div>
+<label for="children">Number of Children</label><br>
+
+<select id="children" name="children">
+    <option value="0">0</option>
+    <option value="1">1</option>
+    <option value="2">2</option>
+</select>
+
+<br><br>
+<div id="child1Section" style="display: none;">
+
+    <h3>Child 1 Details</h3>
+
+    <label for="child1name">Child 1 Name</label><br>
+    <input type="text" id="child1name" name="child1name" placeholder="Enter child name"><br><br>
+
+    <label for="child1gender">Gender</label><br>
+
+    <input type="radio" id="child1male" name="child1gender" value="Male">
+    <label for="child1male">Male</label>
+
+    <input type="radio" id="child1female" name="child1gender" value="Female">
+    <label for="child1female">Female</label>
+
+    <br><br>
+
+</div>
+<div id="child2Section" style="display: none;">
+
+    <h3>Child 2 Details</h3>
+
+    <label for="child2name">Child 2 Name</label><br>
+    <input type="text" id="child2name" name="child2name" placeholder="Enter child name"><br><br>
+
+    <label for="child2gender">Gender</label><br>
+
+    <input type="radio" id="child2male" name="child2gender" value="Male">
+    <label for="child2male">Male</label>
+
+    <input type="radio" id="child2female" name="child2gender" value="Female">
+    <label for="child2female">Female</label>
+
+    <br><br>
+
+</div>
+<hr>
+
+<h2>🏢 Business Details</h2>
+
+<label for="businessname">Business Name</label><br>
+<input type="text" id="businessname" name="businessname" placeholder="Enter business name"><br><br>
+
+<label for="businesstype">Business Type</label><br>
+
+<select id="businesstype" name="businesstype">
+    <option value="">-- Select Business Type --</option>
+    <option value="Retail">Retail</option>
+    <option value="Wholesale">Wholesale</option>
+    <option value="Manufacturing">Manufacturing</option>
+    <option value="Service">Service</option>
+    <option value="Other">Other</option>
+</select>
+
+<br><br>
+
+<label for="gst">GST Number</label><br>
+<input type="text" id="gst" name="gst" placeholder="Enter GST Number"><br><br>
+
+<label for="employees">Number of Employees</label><br>
+<input type="number" id="employees" name="employees" placeholder="Enter number of employees"><br><br>
+
+<hr>
+
+<h2>📍 Address Details</h2>
+
+<label for="house">House No.</label><br>
+<input type="text" id="house" name="house" placeholder="Enter house number"><br><br>
+
+<label for="street">Street</label><br>
+<input type="text" id="street" name="street" placeholder="Enter street name"><br><br>
+
+<label for="landmark">Landmark</label><br>
+<input type="text" id="landmark" name="landmark" placeholder="Nearby landmark"><br><br>
+
+<label for="city">City</label><br>
+<input type="text" id="city" name="city" placeholder="Enter city"><br><br>
+
+<label for="state">State</label><br>
+<select id="state" name="state">
+    <option value="">-- Select State --</option>
+    <option>Haryana</option>
+    <option>Delhi</option>
+    <option>Punjab</option>
+    <option>Uttar Pradesh</option>
+    <option>Rajasthan</option>
+    <option>Other</option>
+</select>
+
+<br><br>
+
+<label for="pincode">PIN Code</label><br>
+<input type="text" id="pincode" name="pincode" placeholder="Enter PIN Code"><br><br>
+<button type="submit">Submit</button>
+</form>
+</div>
+
+
+<script>
+
+const single = document.getElementById("single");
+const married = document.getElementById("married");
+const spouseSection = document.getElementById("spouseSection");
+
+single.addEventListener("click", function(){
+    spouseSection.style.display = "none";
+});
+
+married.addEventListener("click", function(){
+    spouseSection.style.display = "block";
+    
+});
+const children = document.getElementById("children");
+const child1Section = document.getElementById("child1Section");
+const child2Section = document.getElementById("child2Section");
+
+children.addEventListener("change", function(){
+
+    if(children.value == "0"){
+        child1Section.style.display = "none";
+        child2Section.style.display = "none";
+    }
+
+    else if(children.value == "1"){
+        child1Section.style.display = "block";
+        child2Section.style.display = "none";
+    }
+
+    else if(children.value == "2"){
+        child1Section.style.display = "block";
+        child2Section.style.display = "block";
+    }
+
+});
+
+</script>
+
+</body>
+</html>

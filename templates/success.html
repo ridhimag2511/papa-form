@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Registration Successful</title>
+
+    <style>
+        body{
+            font-family: Poppins, Arial, sans-serif;
+            background: linear-gradient(135deg,#4facfe,#00f2fe);
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+            margin:0;
+        }
+
+        .card{
+            background:white;
+            padding:40px;
+            border-radius:20px;
+            text-align:center;
+            width:500px;
+            box-shadow:0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        h1{
+            color:green;
+        }
+
+        p{
+            font-size:18px;
+        }
+
+        a{
+            text-decoration:none;
+            background:#0077cc;
+            color:white;
+            padding:12px 25px;
+            border-radius:10px;
+        }
+
+        a:hover{
+            background:#005fa3;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>✅ Registration Successful</h1>
+
+<p>Thank You <b>{{ fullname }}</b></p>
+
+<p>Your information has been submitted successfully.</p>
+
+<br>
+
+<a href="/">Go Back</a>
+
+</div>
+
+</body>
+
+</html>
